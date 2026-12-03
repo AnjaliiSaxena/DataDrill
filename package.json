@@ -1,0 +1,19 @@
+{
+  "name": "datadrill",
+  "version": "1.0.0",
+  "description": "Daily practice website for data analyst and data scientist roles",
+  "scripts": {
+    "build": "python3 build.py",
+    "test": "node test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.117.3",
+    "skulpt": "^1.2.0",
+    "sql.js": "^1.10.3",
+    "xlsx": "^0.18.5"
+  },
+  "private": true
+}
